@@ -1,0 +1,67 @@
+/* Creating shared CSS variables to eliminate duplication */
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap");
+
+:root {
+  /* Brand Colors */
+  --primary-green: #2e7d32;
+  --primary-green-light: #388e3c;
+  --primary-green-dark: #1b5e20;
+  --success-green: #2ecc71;
+  --success-green-dark: #27ae60;
+  --primary: #2ecc71;
+
+  /* Background Colors */
+  --background-light: #f8fafb;
+  --background-green: #e8f5e9;
+  --white: #ffffff;
+
+  /* Text Colors */
+  --text-dark: #1f1f1f;
+  --text-medium: #666666;
+  --gray-400: #9ca3af;
+  --gray-600: #4b5563;
+
+  /* Status Colors */
+  --error-red: #c62828;
+  --error-bg: #ffebee;
+  --success-bg: #d4edda;
+  --success-text: #155724;
+
+  /* Borders and Shadows */
+  --border-light: rgba(46, 125, 50, 0.1);
+  --shadow-light: 0 4px 20px rgba(0, 0, 0, 0.05);
+  --shadow-medium: 0 8px 32px rgba(0, 0, 0, 0.1);
+  --shadow-heavy: 0 20px 60px rgba(0, 0, 0, 0.15);
+  --shadow-green: 0 8px 25px rgba(46, 125, 50, 0.3);
+
+  /* Border Radius */
+  --border-radius-sm: 8px;
+  --border-radius-md: 12px;
+  --border-radius-lg: 20px;
+  --border-radius-xl: 24px;
+
+  /* Transitions */
+  --transition-fast: 0.2s ease;
+  --transition-medium: 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+
+  /* Spacing */
+  --space-xs: 4px;
+  --space-sm: 8px;
+  --space-md: 16px;
+  --space-lg: 24px;
+  --space-xl: 32px;
+  --space-2xl: 48px;
+}
+
+/* Global Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Inter", sans-serif;
+  line-height: 1.6;
+  color: var(--text-dark);
+}
